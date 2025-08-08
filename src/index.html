@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Omata Catalog Viewer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="/fonts.css" />
+  </head>
+  <body class="bg-gray-100 min-h-screen">
+    <header class="bg-white shadow p-4 flex items-center justify-between">
+      <h1 class="text-xl font-bold">Omata Catalog Viewer</h1>
+      <div class="flex gap-2">
+        <button id="open-btn" class="px-3 py-1 bg-blue-500 text-white rounded">Open Catalog</button>
+        <button id="save-btn" class="px-3 py-1 bg-green-500 text-white rounded">Save Catalog</button>
+      </div>
+    </header>
+    <main class="p-4">
+      <div class="flex items-center gap-4 mb-4">
+        <label for="zoom-range" class="font-medium">Zoom:</label>
+        <input id="zoom-range" type="range" min="0" max="4" value="3" class="w-40">
+        <span id="zoom-label" class="ml-2 text-sm"></span>
+        <label for="page-select" class="ml-8 font-medium">Page:</label>
+        <button id="prev-page" class="px-2 py-1 bg-gray-300 rounded">&lt;</button>
+        <span id="page-label" class="px-2"></span>
+        <button id="next-page" class="px-2 py-1 bg-gray-300 rounded">&gt;</button>
+      </div>
+      <div id="image-grid" class="grid gap-2"></div>
+    </main>
+    <script type="module" src="./catalogViewer.ts"></script>
+  </body>
+</html>
